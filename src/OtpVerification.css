@@ -1,0 +1,343 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Segoe UI', sans-serif;
+}
+
+body{
+  background:#4d4f63;
+}
+
+/* =========================
+   PAGE
+========================= */
+
+.otp-page{
+  width:100%;
+  min-height:100vh;
+
+  display:flex;
+  justify-content:center;
+  align-items:center;
+
+  padding:12px 24px;
+}
+
+/* =========================
+   MAIN CONTAINER
+========================= */
+
+.otp-container{
+  width:100%;
+  max-width:1450px;
+  min-height:94vh;
+
+  background:#f7f7f7;
+
+  display:grid;
+  grid-template-columns:1fr 1fr;
+
+  overflow:hidden;
+}
+
+/* =========================
+   LEFT SECTION
+========================= */
+
+.otp-left{
+  position:relative;
+
+  padding:20px;
+
+  background:
+  linear-gradient(
+    rgba(255,255,255,0.74),
+    rgba(255,255,255,0.74)
+  ),
+  url("https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=1200&auto=format&fit=crop");
+
+  background-size:cover;
+  background-position:center;
+
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+/* =========================
+   LOGO
+========================= */
+
+.logo{
+  position:absolute;
+
+  top:20px;
+  left:30px;
+
+  font-size:18px;
+  font-weight:700;
+
+  color:#17258e;
+}
+
+.logo span{
+  color:#ff8c52;
+}
+
+/* =========================
+   RUNNER CARD
+========================= */
+
+.runner-card{
+  width:245px;
+  height:340px;
+
+  border-radius:28px;
+
+  overflow:hidden;
+
+  position:relative;
+
+  box-shadow:
+  0px 15px 40px rgba(0,0,0,0.22);
+}
+
+.runner-card img{
+  width:100%;
+  height:100%;
+
+  object-fit:cover;
+}
+
+.overlay{
+  position:absolute;
+  inset:0;
+
+  background:
+  linear-gradient(
+    to top,
+    rgba(0,0,0,0.68),
+    rgba(0,0,0,0.05)
+  );
+}
+
+/* =========================
+   CARD TEXT
+========================= */
+
+.card-text{
+  position:absolute;
+
+  bottom:24px;
+  left:0;
+
+  width:100%;
+
+  text-align:center;
+
+  color:white;
+
+  font-size:16px;
+  font-weight:600;
+
+  line-height:1.45;
+}
+
+/* =========================
+   RIGHT SECTION
+========================= */
+
+.otp-right{
+  background:#f7f7f7;
+
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+/* =========================
+   OTP BOX
+========================= */
+
+.otp-box{
+  width:350px;
+
+  margin-top:-120px;
+}
+
+.otp-box h2{
+  font-size:22px;
+  font-weight:700;
+
+  color:#17258e;
+
+  line-height:1.35;
+
+  margin-bottom:30px;
+}
+
+.otp-box label{
+  display:block;
+
+  margin-bottom:10px;
+
+  font-size:12px;
+  font-weight:500;
+
+  color:#222;
+}
+
+/* =========================
+   OTP INPUTS
+========================= */
+
+.otp-inputs{
+  display:flex;
+  justify-content:space-between;
+  gap:10px;
+  width:100%;
+  margin-bottom:18px;
+}
+
+.otp-inputs input{
+  width:46px;
+  height:46px;
+
+  border:1px solid #d6d6d6;
+  border-radius:8px;
+
+  background:#fff;
+
+  text-align:center;
+
+  font-size:18px;
+  font-weight:600;
+
+  color:#1a238e;
+
+  outline:none;
+
+  display:flex;
+  justify-content:center;
+  align-items:center;
+
+  padding:0;
+
+  line-height:46px;
+
+  caret-color:#1a238e;
+
+  transition:0.3s;
+}
+
+.otp-inputs input:focus{
+  border-color:#17258e;
+
+  box-shadow:
+  0 0 0 2px rgba(23,37,142,0.08);
+}
+
+/* =========================
+   BUTTON
+========================= */
+
+.otp-btn{
+  width:100%;
+  height:42px;
+
+  border:none;
+  border-radius:6px;
+
+  background:#151f97;
+
+  color:white;
+
+  font-size:13px;
+  font-weight:600;
+
+  cursor:pointer;
+
+  transition:0.3s;
+
+  margin-bottom:16px;
+}
+
+.otp-btn:hover{
+  background:#0c136f;
+}
+
+/* =========================
+   RESEND
+========================= */
+
+.resend-text{
+  text-align:center;
+
+  font-size:12px;
+
+  color:#9b9b9b;
+}
+
+.resend-text span{
+  color:#17258e;
+
+  font-weight:600;
+
+  cursor:pointer;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width:950px){
+
+  .otp-container{
+    grid-template-columns:1fr;
+  }
+
+  .otp-left{
+    min-height:520px;
+  }
+
+  .otp-right{
+    padding:80px 20px;
+  }
+
+  .otp-box{
+    margin-top:0;
+  }
+
+}
+
+@media(max-width:500px){
+
+  .otp-page{
+    padding:10px;
+  }
+
+  .otp-box{
+    width:100%;
+  }
+
+  .otp-box h2{
+    font-size:20px;
+  }
+
+  .otp-inputs{
+    justify-content:center;
+    gap:8px;
+  }
+
+  .otp-inputs input{
+    width:40px;
+    height:40px;
+  }
+
+  .runner-card{
+    width:200px;
+    height:300px;
+  }
+
+}

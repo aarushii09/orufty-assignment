@@ -1,0 +1,114 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, sans-serif;
+}
+
+.notfound-page{
+  min-height:100vh;
+
+  background:#f5f7fb;
+
+  display:flex;
+  justify-content:center;
+  align-items:center;
+
+  padding:20px;
+}
+
+.notfound-card{
+  width:100%;
+  max-width:600px;
+
+  background:white;
+
+  padding:60px 40px;
+
+  border-radius:25px;
+
+  text-align:center;
+
+  box-shadow:0 4px 15px rgba(0,0,0,0.05);
+}
+
+.notfound-card h1{
+  font-size:120px;
+
+  color:#101A8B;
+
+  margin-bottom:10px;
+}
+
+.notfound-card h2{
+  font-size:38px;
+
+  color:#111827;
+
+  margin-bottom:15px;
+}
+
+.notfound-card p{
+  color:#666;
+
+  font-size:17px;
+
+  line-height:1.7;
+
+  margin-bottom:35px;
+}
+
+.home-btn{
+  display:inline-flex;
+
+  justify-content:center;
+  align-items:center;
+
+  width:220px;
+  height:55px;
+
+  background:#101A8B;
+
+  color:white;
+
+  text-decoration:none;
+
+  border-radius:12px;
+
+  font-size:16px;
+  font-weight:600;
+
+  transition:0.3s;
+}
+
+.home-btn:hover{
+  background:#0b1269;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width:600px){
+
+  .notfound-card{
+    padding:40px 20px;
+  }
+
+  .notfound-card h1{
+    font-size:90px;
+  }
+
+  .notfound-card h2{
+    font-size:28px;
+  }
+
+  .notfound-card p{
+    font-size:15px;
+  }
+
+  .home-btn{
+    width:100%;
+  }
+
+}

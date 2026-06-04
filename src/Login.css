@@ -1,0 +1,346 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Segoe UI', sans-serif;
+}
+
+body{
+  background:#4d4f63;
+}
+
+/* ===================================
+   MAIN PAGE
+=================================== */
+
+.login-page{
+  width:100%;
+  min-height:100vh;
+
+  display:flex;
+  justify-content:center;
+  align-items:center;
+
+  padding:14px 26px;
+}
+
+/* ===================================
+   MAIN CONTAINER
+=================================== */
+
+.main-container{
+  width:100%;
+  max-width:1450px;
+  height:94vh;
+
+  background:#f6f6f6;
+
+  display:grid;
+  grid-template-columns:1fr 1fr;
+
+  overflow:hidden;
+}
+
+/* ===================================
+   LEFT SECTION
+=================================== */
+
+.left-section{
+  position:relative;
+
+  padding:18px;
+
+  background:
+  linear-gradient(
+    rgba(255,255,255,0.72),
+    rgba(255,255,255,0.72)
+  ),
+  url("https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=1200&auto=format&fit=crop");
+
+  background-size:400px;
+  background-position:center;
+
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+/* ===================================
+   LOGO
+=================================== */
+
+.logo{
+  position:absolute;
+
+  top:22px;
+  left:28px;
+
+  font-size:20px;
+  font-weight:700;
+
+  color:#1d278f;
+
+  letter-spacing:-0.5px;
+}
+
+.logo span{
+  color:#ff8d4d;
+}
+
+/* ===================================
+   RUNNER CARD
+=================================== */
+
+.runner-card{
+  width:245px;
+  height:345px;
+
+  border-radius:28px;
+
+  overflow:hidden;
+
+  position:relative;
+
+  box-shadow:
+  0px 20px 40px rgba(0,0,0,0.22);
+}
+
+.runner-card img{
+  width:100%;
+  height:100%;
+
+  object-fit:cover;
+}
+
+.overlay{
+  position:absolute;
+  inset:0;
+
+  background:
+  linear-gradient(
+    to top,
+    rgba(0,0,0,0.62),
+    rgba(0,0,0,0.02)
+  );
+}
+
+/* ===================================
+   CARD TEXT
+=================================== */
+
+.card-text{
+  position:absolute;
+
+  bottom:26px;
+  left:0;
+
+  width:100%;
+
+  text-align:center;
+
+  color:white;
+
+  font-size:16px;
+  font-weight:600;
+
+  line-height:1.45;
+}
+
+/* ===================================
+   RIGHT SECTION
+=================================== */
+
+.right-section{
+  background:#f7f7f7;
+
+  position:relative;
+
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+/* ===================================
+   LOGIN BOX
+=================================== */
+
+.login-box{
+  width:355px;
+  
+  margin-top:-120px;
+}
+
+.login-box h2{
+  text-align:left;
+
+  color:#1a237e;
+
+  font-size:25px;
+  font-weight:700;
+
+  line-height:1.35;
+
+  margin-bottom:28px;
+}
+
+/* ===================================
+   FORM GROUP
+=================================== */
+
+.form-group{
+  margin-bottom:16px;
+}
+
+.form-group label{
+  display:block;
+
+  margin-bottom:8px;
+  text-align:left;
+  color:#222;
+
+  font-size:12px;
+  font-weight:500;
+}
+
+.form-group input{
+  width:100%;
+  height:44px;
+
+  border:1px solid #dddddd;
+  border-radius:6px;
+
+  background:#ffffff;
+
+  padding:0 14px;
+
+  font-size:13px;
+
+  outline:none;
+
+  transition:0.3s;
+}
+
+.form-group input::placeholder{
+  color:#b7b7b7;
+}
+
+.form-group input:focus{
+  border-color:#1d278f;
+}
+
+/* ===================================
+   LOGIN BUTTON
+=================================== */
+
+.login-btn{
+  width:100%;
+  height:42px;
+  border:none;
+  border-radius:6px;
+  background:#161e9a;
+  color:white;
+  font-size:13px;
+  font-weight:600;
+  cursor:pointer;
+  transition:0.3s;
+}
+.login-btn:hover{
+  background:#0b1268;
+}
+
+/* ===================================
+   SIGNUP BOX
+=================================== */
+
+.signup-box{
+  position:absolute;
+
+  bottom:78px;
+
+  width:355px;
+
+  border:1px dashed #e6e6e6;
+
+  border-radius:8px;
+
+  background:white;
+
+  padding:18px 10px;
+
+  text-align:center;
+}
+
+.signup-box p{
+  color:#a0a0a0;
+
+  font-size:12px;
+
+  margin-bottom:4px;
+}
+
+.signup-box a{
+  text-decoration:none;
+
+  color:#111a91;
+
+  font-size:13px;
+  font-weight:600;
+}
+
+/* ===================================
+   RESPONSIVE
+=================================== */
+
+@media(max-width:950px){
+
+  .main-container{
+    grid-template-columns:1fr;
+    height:auto;
+  }
+
+  .left-section{
+    min-height:520px;
+  }
+
+  .right-section{
+    padding:90px 20px 180px;
+  }
+
+  .login-box{
+    margin-top:0;
+  }
+
+  .signup-box{
+    width:90%;
+  }
+
+}
+
+@media(max-width:500px){
+
+  .login-page{
+    padding:10px;
+  }
+
+  .main-container{
+    min-height:auto;
+  }
+
+  .runner-card{
+    width:200px;
+    height:300px;
+  }
+
+  .login-box{
+    width:100%;
+  }
+
+  .login-box h2{
+    font-size:22px;
+  }
+
+  .logo{
+    font-size:18px;
+  }
+
+}

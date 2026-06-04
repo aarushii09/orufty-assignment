@@ -1,0 +1,249 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, sans-serif;
+}
+
+.add-product-page{
+  min-height:100vh;
+
+  background:#f5f7fb;
+
+  padding:0px;
+}
+
+/* =========================
+   HEADER
+========================= */
+
+.page-header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+
+  margin-bottom:35px;
+}
+
+.page-header h1{
+  font-size:38px;
+  color:#101A8B;
+
+  margin-bottom:8px;
+}
+
+.page-header p{
+  color:#666;
+}
+
+.back-btn{
+  height:50px;
+
+  padding:0 20px;
+
+  border:none;
+  border-radius:10px;
+
+  background:#101A8B;
+  color:white;
+
+  display:flex;
+  align-items:center;
+  gap:10px;
+
+  cursor:pointer;
+
+  font-size:15px;
+  font-weight:600;
+}
+
+/* =========================
+   FORM CONTAINER
+========================= */
+
+.form-container{
+  display:grid;
+
+  grid-template-columns:1fr 1fr;
+
+  gap:30px;
+
+  margin-bottom:30px;
+}
+
+.left-form,
+.right-form{
+  background:white;
+
+  padding:30px;
+
+  border-radius:18px;
+
+  box-shadow:0 4px 15px rgba(0,0,0,0.05);
+}
+
+/* INPUT GROUP */
+
+.input-group{
+  margin-bottom:25px;
+}
+
+.input-group label{
+  display:block;
+
+  margin-bottom:10px;
+
+  color:#333;
+
+  font-weight:600;
+}
+
+.input-group input,
+.input-group select,
+.input-group textarea{
+  width:100%;
+
+  border:1px solid #ddd;
+
+  border-radius:10px;
+
+  padding:15px;
+
+  outline:none;
+
+  font-size:15px;
+
+  transition:0.3s;
+}
+
+.input-group input{
+  height:55px;
+}
+
+.input-group input:focus,
+.input-group select:focus,
+.input-group textarea:focus{
+  border-color:#101A8B;
+}
+
+/* =========================
+   UPLOAD BOX
+========================= */
+
+.upload-box{
+  border:2px dashed #cbd5e1;
+
+  border-radius:18px;
+
+  padding:50px 20px;
+
+  text-align:center;
+
+  margin-top:20px;
+}
+
+.upload-icon{
+  font-size:50px;
+
+  color:#101A8B;
+
+  margin-bottom:20px;
+}
+
+.upload-box h3{
+  margin-bottom:10px;
+
+  color:#101A8B;
+}
+
+.upload-box p{
+  color:#777;
+
+  margin-bottom:20px;
+}
+
+.upload-box button{
+  height:45px;
+
+  padding:0 22px;
+
+  border:none;
+  border-radius:10px;
+
+  background:#101A8B;
+  color:white;
+
+  cursor:pointer;
+
+  font-weight:600;
+}
+
+/* =========================
+   ACTION BUTTONS
+========================= */
+
+.action-buttons{
+  display:flex;
+  justify-content:flex-end;
+
+  gap:20px;
+}
+
+.action-buttons button{
+  height:50px;
+
+  padding:0 25px;
+
+  border:none;
+  border-radius:10px;
+
+  cursor:pointer;
+
+  font-size:15px;
+  font-weight:600;
+}
+
+.cancel-btn{
+  background:#e5e7eb;
+  color:#111827;
+}
+
+.save-btn{
+  background:#101A8B;
+  color:white;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width:900px){
+
+  .form-container{
+    grid-template-columns:1fr;
+  }
+
+  .page-header{
+    flex-direction:column;
+    gap:20px;
+
+    align-items:flex-start;
+  }
+
+}
+
+@media(max-width:500px){
+
+  .add-product-page{
+    padding:20px;
+  }
+
+  .page-header h1{
+    font-size:30px;
+  }
+
+  .action-buttons{
+    flex-direction:column;
+  }
+
+}
