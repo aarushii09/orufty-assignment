@@ -11,11 +11,10 @@
   min-height:100vh;
 
   background:#44475a;
-
   display:flex;
+
   justify-content:center;
   align-items:center;
-
   padding:30px;
 }
 
@@ -23,9 +22,7 @@
   width:100%;
   max-width:1450px;
   height:94vh;
-
   background:#ffffff;
-
   display:grid;
   grid-template-columns:1fr 1fr;
 
@@ -125,7 +122,7 @@
   background:#fafafa;
 
   position:relative;
-
+  
   display:flex;
   justify-content:center;
   align-items:center;
